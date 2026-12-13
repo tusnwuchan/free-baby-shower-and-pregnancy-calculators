@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Maternity Photoshoot Golden Hour Calculator Widget | BabyShowerDress</title>
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://babyshowerdress.com/pages/maternity-photoshoot-golden-hour-time-calculator">
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;padding:14px;font-family:system-ui,-apple-system,sans-serif;background:#fffaf7;color:#2c221e;line-height:1.5}
+    .box{max-width:560px;margin:0 auto;background:#fff;border:1px solid #e7d9cf;border-radius:12px;padding:18px 20px}
+    h1{margin:0 0 6px;font-size:18px;color:#2c221e}
+    .sub{margin:0 0 14px;font-size:13px;color:#6d584e}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    @media(max-width:460px){.grid{grid-template-columns:1fr}}
+    label{display:block;font-size:12px;font-weight:600;color:#4f3e36;margin-bottom:4px}
+    input,select{width:100%;padding:8px 10px;border:1px solid #d9c8bc;border-radius:8px;font-size:14px;background:#fffdfb;color:#2c221e}
+    button{margin-top:12px;width:100%;padding:10px 14px;background:#8b4f41;color:#fff;border:0;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer}
+    button:hover{background:#733f33}
+    .res{margin-top:14px;padding:12px 14px;background:#fbf3ee;border:1px solid #ead8cc;border-radius:9px;font-size:13.5px}
+    .row{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px dashed #e6d6cb}
+    .row:last-child{border-bottom:0}
+    .foot{margin-top:12px;font-size:11.5px;color:#7a665c;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+    .foot a{color:#8b4f41;font-weight:600;text-decoration:none}
+    .foot a:hover{text-decoration:underline}
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Maternity Photoshoot Golden Hour Calculator</h1>
+    <p class="sub">Enter sunset time and location setting to plan soft, flattering outdoor light for Weeks 28–34 sessions.</p>
+    <div class="grid">
+      <div>
+        <label for="sunset">Local Sunset Time</label>
+        <input id="sunset" type="time" value="19:30">
+      </div>
+      <div>
+        <label for="setting">Shoot Location</label>
+        <select id="setting">
+          <option value="open">Open Beach / Meadow (flat horizon)</option>
+          <option value="trees">Park / Trees / Urban Shade (+20 min earlier)</option>
+          <option value="valley">Mountains / Canyon (+35 min earlier)</option>
+        </select>
+      </div>
+    </div>
+    <button type="button" id="calcBtn">Calculate Golden Hour Schedule</button>
+    <div class="res" id="out" aria-live="polite"></div>
+    <div class="foot">
+      <span>Zero-login embeddable widget</span>
+      <span>Powered by <a href="https://babyshowerdress.com/pages/maternity-photoshoot-golden-hour-time-calculator" target="_blank" rel="noopener">BabyShowerDress Golden Hour Tool</a></span>
+    </div>
+  </div>
+  <script>
+    function fmt(mins){
+      mins = ((mins % 1440) + 1440) % 1440;
+      const h = Math.floor(mins / 60), m = mins % 60;
+      const ampm = h >= 12 ? "PM" : "AM";
+      const h12 = (h % 12) || 12;
+      return h12 + ":" + String(m).padStart(2,"0") + " " + ampm;
+    }
+    function calc(){
+      const val = document.getElementById("sunset").value || "19:30";
+      const parts = val.split(":").map(Number);
+      const sunset = parts[0]*60 + parts[1];
+      const setting = document.getElementById("setting").value;
+      const shift = setting === "valley" ? 35 : (setting === "trees" ? 20 : 0);
+      const eff = sunset - shift;
+      const arrive = eff - 85;
+      const start = eff - 70;
+      const peak = eff - 35;
+      const end = eff - 5;
+      document.getElementById("out").innerHTML =
+        '<div class="row"><span>Arrive &amp; steam / adjust gown</span><strong>' + fmt(arrive) + '</strong></div>' +
+        '<div class="row"><span>Warm directional light begins</span><strong>' + fmt(start) + '</strong></div>' +
+        '<div class="row"><span>Peak Golden Hour (flowing silhouettes)</span><strong>' + fmt(peak) + ' – ' + fmt(end) + '</strong></div>' +
+        '<div class="row"><span>Soft blue-hour twilight wrap</span><strong>' + fmt(eff + 15) + '</strong></div>';
+    }
+    document.getElementById("calcBtn").addEventListener("click", calc);
+    document.getElementById("sunset").addEventListener("change", calc);
+    document.getElementById("setting").addEventListener("change", calc);
+    calc();
+  </script>
+</body>
+</html>

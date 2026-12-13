@@ -41,3 +41,13 @@ An open reference directory of **188 free, zero-login browser calculators, print
 
 - [2026 Maternity Dress Pricing & Policy Benchmark Repository](https://github.com/tusnwuchan/maternity-dress-open-benchmark-2026)
 - [All 210+ Baby Shower Dresses ($50.99–$81.99, $0 Shipping, 30-Day Cash Refunds)](https://babyshowerdress.com/collections/all-baby-shower-dresses)
+
+
+## Embeddable Zero-Login Widgets & Benchmark Chart (Free to Embed)
+
+Bloggers, maternity photographers, and doulas can embed our interactive calculators directly on WordPress, Squarespace, or Wix with zero login required:
+
+- **Embed Gallery & Copy-Paste Code**: https://maternity-dress-benchmark-2026.pages.dev/embed/
+- **Maternity Photoshoot Golden Hour Calculator Widget**: `https://maternity-dress-benchmark-2026.pages.dev/embed/golden-hour.html`
+- **When to Have a Baby Shower Calculator Widget**: `https://maternity-dress-benchmark-2026.pages.dev/embed/baby-shower-date.html`
+- **2026 Own vs Rent Pricing Benchmark Chart (SVG · CC-BY 4.0)**: `https://maternity-dress-benchmark-2026.pages.dev/charts/own-vs-rent-2026.svg`
