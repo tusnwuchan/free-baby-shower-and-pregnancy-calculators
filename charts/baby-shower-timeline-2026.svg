@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 380" width="840" height="380" role="img" aria-label="2026 Baby Shower and Maternity Photoshoot Planning Timeline (Weeks 20 to 36)">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffaf7"/>
+      <stop offset="100%" stop-color="#f7eee8"/>
+    </linearGradient>
+  </defs>
+  <rect width="840" height="380" rx="14" fill="url(#tbg)" stroke="#e6d6cb" stroke-width="1.5"/>
+  <text x="36" y="44" font-family="system-ui,-apple-system,sans-serif" font-size="21" font-weight="700" fill="#2c221e">Baby Shower &amp; Maternity Photoshoot Timeline (Weeks 20–36)</text>
+  <text x="36" y="68" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#6b574e">Standard Single-Pregnancy Planning Milestones · CC-BY 4.0 Free to Embed for Parenting Guides &amp; Photographers</text>
+
+  <!-- Timeline Bar -->
+  <line x1="70" y1="150" x2="770" y2="150" stroke="#d8c0b3" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Node 1: Weeks 20-23 -->
+  <circle cx="110" cy="150" r="14" fill="#8b4f41"/>
+  <text x="110" y="154" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fff">1</text>
+  <rect x="36" y="178" width="150" height="122" rx="10" fill="#fff" stroke="#e6d6cb"/>
+  <text x="48" y="201" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#8b4f41">Weeks 20–23</text>
+  <text x="48" y="220" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#2c221e">Pick Date &amp; Venue</text>
+  <text x="48" y="239" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">• Set shower target</text>
+  <text x="48" y="255" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">  (Weeks 28–32)</text>
+  <text x="48" y="271" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">• Book maternity</text>
+  <text x="48" y="287" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">  photographer</text>
+
+  <!-- Node 2: Weeks 24-25 -->
+  <circle cx="290" cy="150" r="14" fill="#8b4f41"/>
+  <text x="290" y="154" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fff">2</text>
+  <rect x="214" y="178" width="152" height="122" rx="10" fill="#fff" stroke="#e6d6cb"/>
+  <text x="226" y="201" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#8b4f41">Weeks 24–25</text>
+  <text x="226" y="220" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#2c221e">Send Invites &amp; Order</text>
+  <text x="226" y="239" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">• Mail invites (6 wk</text>
+  <text x="226" y="255" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">  prior to event)</text>
+  <text x="226" y="271" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">• Order maternity</text>
+  <text x="226" y="287" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">  dress (3–4 wk lead)</text>
+
+  <!-- Node 3: Weeks 28-32 -->
+  <circle cx="480" cy="150" r="16" fill="#a85543"/>
+  <text x="480" y="154" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fff">3</text>
+  <rect x="394" y="178" width="172" height="122" rx="10" fill="#fff" stroke="#b56c5a" stroke-width="1.5"/>
+  <text x="406" y="201" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#a85543">Weeks 28–32 (Peak)</text>
+  <text x="406" y="220" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#2c221e">Shower &amp; Shoot Window</text>
+  <text x="406" y="239" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">• Clear rounded bump</text>
+  <text x="406" y="255" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">• High comfort &amp; energy</text>
+  <text x="406" y="271" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">• Twins: shift 4 wks</text>
+  <text x="406" y="287" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">  earlier (Weeks 24–28)</text>
+
+  <!-- Node 4: Weeks 33-36 -->
+  <circle cx="690" cy="150" r="14" fill="#8b4f41"/>
+  <text x="690" y="154" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fff">4</text>
+  <rect x="594" y="178" width="210" height="122" rx="10" fill="#fff" stroke="#e6d6cb"/>
+  <text x="606" y="201" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#8b4f41">Weeks 33–36</text>
+  <text x="606" y="220" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#2c221e">Wash Gifts &amp; Hospital Bag</text>
+  <text x="606" y="239" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">• Send thank-you notes</text>
+  <text x="606" y="255" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">• Buy missing registry items</text>
+  <text x="606" y="271" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">• Pack newborn hospital bag</text>
+  <text x="606" y="287" font-family="system-ui,sans-serif" font-size="11" fill="#5e4d44">• Rest ahead of delivery</text>
+
+  <!-- Footer Attribution -->
+  <line x1="36" y1="326" x2="804" y2="326" stroke="#e4d5ca" stroke-width="1"/>
+  <text x="36" y="352" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" fill="#6b574e">Source: BabyShowerDress Free Planning Tools · CC-BY 4.0 · babyshowerdress.com/pages/when-to-have-a-baby-shower-calculator</text>
+  <text x="706" y="352" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700" fill="#8b4f41">Free to Embed</text>
+</svg>
